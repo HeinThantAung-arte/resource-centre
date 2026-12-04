@@ -134,6 +134,9 @@ def return_item():
                         print("Laptop", tag, "returned.")
             else:
                 print("Invalid item type.")
+        elif x == 5:
+             print("Cameras available:", count_available(c))
+             print("Laptops available:", count_available(l))
 
 
 
